@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aurora Apparel — Modern Clothing Brand</title>
+  <meta name="description" content="Aurora Apparel — minimalist, sustainable clothing." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#">Aurora</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="cta">Shop</button>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Clean lines. Lasting style.</h1>
+          <p>Seasonless essentials crafted with attention and care. Discover our latest collection.</p>
+          <a class="btn-primary" href="#collections">Explore Collection</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1520975915151-2b95b8c6a0b9?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Model wearing minimalist clothing">
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="collections container">
+      <h2>Featured</h2>
+      <p class="lede">Core pieces designed to mix and wear all year round.</p>
+      <div class="grid products">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Crewneck sweatshirt">
+          <div class="card-body">
+            <h3>Crew Sweatshirt</h3>
+            <p class="price">$69</p>
+            <button class="btn-outline" data-product="Crew Sweatshirt" data-price="$69" data-image="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">View</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1520975915127-5c5f4b0d6b7e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Relaxed tee">
+          <div class="card-body">
+            <h3>Relaxed Tee</h3>
+            <p class="price">$29</p>
+            <button class="btn-outline" data-product="Relaxed Tee" data-price="$29" data-image="https://images.unsplash.com/photo-1520975915127-5c5f4b0d6b7e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">View</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Straight trousers">
+          <div class="card-body">
+            <h3>Straight Trousers</h3>
+            <p class="price">$89</p>
+            <button class="btn-outline" data-product="Straight Trousers" data-price="$89" data-image="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder">View</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Aurora</h2>
+      <p>We design simple, lasting pieces focused on quality and sustainability. Small batches, transparent sourcing, and timeless design.</p>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Stay in touch</h2>
+      <form class="contact-form" action="#" onsubmit="alert('Thanks — this is a demo site.'); return false;">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@domain.com" required>
+        <button class="btn-primary" type="submit">Join Newsletter</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aurora Apparel — Built for the everyday.</p>
+    </div>
+  </footer>
+
+  <!-- Product modal -->
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modalClose" class="modal-close" aria-label="Close">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalPrice"></p>
+        <button class="btn-primary">Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
